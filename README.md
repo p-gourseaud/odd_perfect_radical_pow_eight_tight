@@ -1,8 +1,9 @@
 # Explicit 5/8 Radical Bound for Perfect Numbers
 
 [![CI](https://github.com/p-gourseaud/odd_perfect_radical_pow_eight_tight/actions/workflows/ci.yml/badge.svg)](https://github.com/p-gourseaud/odd_perfect_radical_pow_eight_tight/actions/workflows/ci.yml)
+[![Palomar](https://data.palomar-registry.org/badges/PALOMAR-2026-12-22-000137.svg)](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000137)
 
-Standalone, unconditional Lean 4 formalization of explicit exponent-$5/8$ upper bounds on the radical $\mathrm{rad}(n) = \prod_{p \mid n} p$ of perfect numbers (`Nat.Perfect n`), packaged for verification with `lake comparator` and registration on [Palomar](https://palomar-registry.org/) ([submission form](https://submit.palomar-registry.org/)).
+Standalone, unconditional Lean 4 formalization of explicit exponent-$5/8$ upper bounds on the radical $\mathrm{rad}(n) = \prod_{p \mid n} p$ of perfect numbers (`Nat.Perfect n`), verified with `lake comparator` and registered on [Palomar](https://palomar-registry.org/) ([`PALOMAR-2026-12-22-000137`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-22-000137); [submission form](https://submit.palomar-registry.org/)).
 
 This proof first appeared in the author's parent Lean 4 repository [`p-gourseaud/perfect-number`](https://github.com/p-gourseaud/perfect-number) (commit `089c209117ee2b6b83250237c81bbec36589a9d4`, file `strategy/Strategy/Proofs/RadicalRegimeTight.lean`, declarations `odd_perfect_radical_pow_eight_tight_v4` and `perfect_radical_pow_eight_tight_v4_all_perfect`). The present repository extracts only its minimal unconditional dependency closure (omitting all unrelated and conditional modules) for standalone `lake comparator` verification.
 
