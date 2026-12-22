@@ -183,8 +183,12 @@ automation:
         in C1, Euler-prime ratio and Brauer/Hagis–McDaniel bounds, 3-adic
         valuation contradictions, Pocklington primality certificates in specific
         H2b subcases, and classical prerequisites (Euler, Sylvester, Touchard,
-        Steuerwald, Kühnel, Acquaah–Konyagin, Zelinsky–Roberts), under strict
-        zero-sorry and standard-axiom invariants.
+        Steuerwald, Kühnel, Acquaah–Konyagin, Zelinsky–Roberts) — including
+        decide-checked finite tables of candidate prime-factor configurations
+        ruling out the five-prime case to establish Kühnel's ω(n) ≥ 6 bound,
+        which in turn yields the elementary lower bounds and the Euler-prime
+        ratio estimate 1402843 p³ < 7082 n used to close cases in the odd-number
+        proof — under strict zero-sorry and standard-axiom invariants.
   spend_usd: "subscription-based"
   notes: >-
     Developed by Pierre Gourseaud with substantial AI assistance (Gemini 4 via
